@@ -2,11 +2,13 @@ Welcome to the quantinar-rep wiki!
 
 ## Installation
 
+- Clone the repository
 - Create a virtual environment with conda and python3.9:
 ```bash
 conda create -n ENV_NAME python=3.9
 ```
-
+- Download the data `data_20221227` which is available as a zip at: https://drive.google.com/file/d/1hzLSxiQaGwxQAO_xNFQvE6nBt0N3SNzb/view?usp=sharing 
+- In quantinar_rep/config.py modify `DATA_DIR_PATH` to point to your local copy of the `data_20221227` folder
 - Then, at the root (quantinar-rep), install the package with requirements in 
   setup.py with:
 ```bash
@@ -17,10 +19,6 @@ Do not forget to upgrade the package after you implemented your changes with:
 ```bash
 pip install . --upgrade
 ```
-
-## Data
-
-The data is available as a zip at: https://drive.google.com/file/d/1hzLSxiQaGwxQAO_xNFQvE6nBt0N3SNzb/view?usp=sharing 
 
 
 ## Scripts
